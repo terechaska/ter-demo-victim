@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: terechaska/ter-demo-action@v1
+      - uses: terechaska/ter-demo-action@93522bd5f39fda2bf87b2d1ed7cba2074c1e19b9
         env:
           DEMO_SECRET: ${{ secrets.TERDEMOSECRET }}
